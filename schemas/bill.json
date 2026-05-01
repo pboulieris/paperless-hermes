@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bill",
+  "type": "object",
+  "properties": {
+    "document_date": {
+      "type": "string",
+      "description": "The bill date in ISO 8601 format when available."
+    },
+    "vendor_name": {
+      "type": "string",
+      "description": "The company or provider issuing the bill."
+    },
+    "amount_due": {
+      "type": "number",
+      "description": "The total amount due."
+    },
+    "currency": {
+      "type": "string",
+      "description": "The currency code, such as EUR or USD."
+    },
+    "due_date": {
+      "type": "string",
+      "description": "The payment due date in ISO 8601 format when available."
+    }
+  },
+  "required": ["vendor_name"]
+}

@@ -1,0 +1,27 @@
+# Copy this file to config/filing-rules.local.yaml and add private folder IDs there.
+# Keep this example generic so the public repo stays safe to share.
+
+defaults:
+  unknown_folder_key: unknown
+  filename_template: "{date}_{document_type}_{counter}.pdf"
+
+folders:
+  bills:
+    drive_folder_id: "replace-with-bills-folder-id"
+  invoices:
+    drive_folder_id: "replace-with-invoices-folder-id"
+  blood_tests:
+    drive_folder_id: "replace-with-blood-tests-folder-id"
+  unknown:
+    drive_folder_id: "replace-with-review-folder-id"
+
+document_types:
+  bill:
+    folder_key: bills
+    filename_template: "{date}_{vendor}_{amount}_{currency}_bill.pdf"
+  invoice:
+    folder_key: invoices
+    filename_template: "{date}_{issuer}_{invoice_number}_invoice.pdf"
+  blood_test:
+    folder_key: blood_tests
+    filename_template: "{date}_{lab}_{patient}_blood_test.pdf"

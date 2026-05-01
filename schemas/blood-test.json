@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Blood Test",
+  "type": "object",
+  "properties": {
+    "test_date": {
+      "type": "string",
+      "description": "The sample or report date in ISO 8601 format when available."
+    },
+    "lab_name": {
+      "type": "string",
+      "description": "The laboratory or clinic that issued the report."
+    },
+    "patient_name": {
+      "type": "string",
+      "description": "The patient name, if present."
+    },
+    "markers": {
+      "type": "array",
+      "description": "Measured blood test markers and their values.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "reference_range": {
+            "type": "string"
+          },
+          "flag": {
+            "type": "string",
+            "description": "Any high, low, abnormal, or out-of-range indicator."
+          }
+        },
+        "required": ["name", "value"]
+      }
+    }
+  },
+  "required": ["lab_name"]
+}
